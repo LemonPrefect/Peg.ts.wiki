@@ -15,10 +15,13 @@ cp 命令包含以下可选 option：
 无 | --include | 包含特定模式的文件
 无 | --exclude | 排除特定模式的文件
 -r | --recursive | 是否递归遍历文件夹下所有文件
-无 | --part-size | 文件分块大小（默认32MB），单位MB
-无 | --thread-num | 并发线程数（默认并发5）
+无 | --part-size | （上传）文件分块大小（默认32MB），单位MB
+无 | --thread-num |（上传） 并发线程数（默认并发5）
 -s | --sign-url | 是否使用签名 URL（默认不使用）
-无 | --sync | 同步模式
+无 | --sync | （上传/下载）同步模式
+无 | --meta | （上传）设置请求头，除了用于控制的响应头之外，都会带 `x-cos-meta-` 前缀。此选项允许多次使用。
+
+> 用于控制的响应头有 "Cache-Control", "Content-Disposition", "Content-Encoding", "Content-Type", "Expires", "Expect"。`--meta` 传入时必须与文中的写法一致。
 
 > --include 和 --exclude 支持标准正则表达式的语法，您可以使用它来过滤出符合特定条件的文件。使用 zsh 时，您可能需要在 pattern 串的两端加上双引号。
 
@@ -36,10 +39,22 @@ cp 命令包含以下可选 option：
 peg cp ~/example.txt doge://bucket1/example.txt
 ```
 
+**上传单文件，设置请求头**
+
+```bash
+peg cp ~/example.txt doge://bucket1/example.txt --meta hello:world --meta this:test
+```
+
 **将本地 test 文件夹下的所有文件上传至 bucket1 桶中的 example 文件夹下**
 
 ```bash
 peg cp ~/test/ doge://bucket1/example/ -r
+```
+
+**将本地 test 文件夹下的所有文件上传至 bucket1 桶中的 example 文件夹下，设置请求头**
+
+```bash
+peg cp ~/test/ doge://bucket1/example/ -r --meta hello:world --meta this:test --meta Content-Type:text/plain
 ```
 
 **将本地 test 文件夹下的所有 .mp4 类型文件上传至 bucket1 桶中的 example 文件夹下**

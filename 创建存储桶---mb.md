@@ -21,13 +21,13 @@ mb 命令包含以下可选 option：
 **创建存储桶 bucket3**
 
 ```bash
-./coscli mb bucket3 -r ap-chengdu -l standard
+peg mb bucket3 -r ap-chengdu -l standard
 ```
 
 **更新配置文件**
 
 ```bash
-./coscli config add bucket3
+peg config add bucket3
 ```
 
 更新后可用 doge://bucket3 访问此存储桶。

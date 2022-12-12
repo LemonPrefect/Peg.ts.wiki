@@ -3,7 +3,7 @@ signurl 命令用于获取某个对象的预签名 URL，可以通过此 URL 匿
 ## 命令格式
 
 ```bash
-./coscli signurl [option]
+./coscli signurl <path> [option]
 ```
 
 > 关于此命令的其他通用选项（例如切换存储桶、切换用户账号等），请参见 [通用选项]() 文档。

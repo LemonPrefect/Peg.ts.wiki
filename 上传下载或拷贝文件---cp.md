@@ -62,6 +62,8 @@ peg cp dir/ doge://bucket1/example/ -r --exclude dirD/.*
 
 ### 下载操作
 
+> 在非 sign-url 手段下，需要确保 QPS 在请求范围内，否则可能有文件下载失败，可以尝试带上 --sync 运行多次或将 QPS 调大。
+
 **下载单文件**
 
 ```bash

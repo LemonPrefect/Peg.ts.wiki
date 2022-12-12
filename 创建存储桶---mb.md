@@ -3,7 +3,7 @@ mb 命令用于创建存储桶。
 ## 命令格式
 
 ```bash
-peg mb <bucket-alias> [flag]
+peg mb <bucket-alias> [option]
 ```
 
 mb 命令包含以下可选 option：

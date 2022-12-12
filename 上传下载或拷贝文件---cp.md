@@ -3,7 +3,7 @@ cp 命令用于上传、下载或拷贝文件。
 ## 命令格式
 
 ```bash
-peg cp <source_path> <destination_path> [flags]
+peg cp <source_path> <destination_path> [option]
 ```
 
 > 关于此命令的其他通用选项（例如切换存储桶、切换用户账号等），请参见 [通用选项]() 文档。

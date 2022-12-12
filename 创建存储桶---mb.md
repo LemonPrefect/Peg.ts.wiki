@@ -10,7 +10,7 @@ mb 命令包含以下可选 option：
 
 简写|全称|用途
 --|--|--
--l|--level|存储桶级别，basic: 基础；standard: 标准
+-l|--level|存储桶级别，basic：基础；standard：标准
 -r|--region|存储桶地域
 
 > 若想在 Peg 中操作以 mb 命令创建的存储桶，需要在 mb 命令成功后，使用 config add 命令在配置文件中更新存储桶配置。

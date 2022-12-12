@@ -20,13 +20,13 @@ rm 命令包含以下可选 option：
 
 ## 操作示例
 
-### 删除文件
+**删除文件**
 
 ```bash
 peg rm doge://bucket1/fig1.png
 ```
 
-### 删除 pictrue 文件夹下的所有文件
+**删除 pictrue 文件夹下的所有文件**
 
 ```bash
 peg rm doge://bucket1/pictrue/ -r

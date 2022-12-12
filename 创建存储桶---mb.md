@@ -30,4 +30,4 @@ mb 命令包含以下可选 option：
 ./coscli config add bucket3
 ```
 
-更新后可用 cos://bucket3 访问此存储桶。
+更新后可用 doge://bucket3 访问此存储桶。

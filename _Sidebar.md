@@ -12,5 +12,5 @@
   * [[移动文件 mv|移动文件---mv]]
   * [[获取文件哈希值 hash|获取文件哈希值---hash]]
   * [[获取预签名 URL signurl|获取预签名 URL---signurl]]
-  * [[CDN 缓存同步性检测---synccheck|CDN 缓存同步性检测 synccheck]]
+  * [[CDN 缓存同步性检测 synccheck|CDN 缓存同步性检测---synccheck]]
 * [[通用选项|通用选项]]

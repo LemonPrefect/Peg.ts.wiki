@@ -1,4 +1,4 @@
-meta 命令用于修改响应头，只能合法地增删改如下的响应头 "Cache-Control", "Content-Disposition", "Content-Encoding", "Content-Type", "Expires", "Expect"。
+meta 命令用于修改响应头，只能合法地增删改如下的响应头 Cache-Control, Content-Disposition, Content-Encoding, Content-Type, Expires, Expect。
 
 ## 命令格式
 

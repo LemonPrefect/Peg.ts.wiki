@@ -21,7 +21,7 @@ cp 命令包含以下可选 option：
 无 | --sync | （上传/下载）同步模式
 无 | --meta | （上传）设置请求头，除了用于控制的响应头之外，都会带 `x-cos-meta-` 前缀。此选项允许多次使用。
 
-> 用于控制的响应头有 "Cache-Control", "Content-Disposition", "Content-Encoding", "Content-Type", "Expires", "Expect"。`--meta` 传入时必须与文中的写法一致。
+> 用于控制的响应头有 Cache-Control, Content-Disposition, Content-Encoding, Content-Type, Expires, Expect。`--meta` 传入时必须与文中的写法一致。
 
 > --include 和 --exclude 支持标准正则表达式的语法，您可以使用它来过滤出符合特定条件的文件。使用 zsh 时，您可能需要在 pattern 串的两端加上双引号。
 

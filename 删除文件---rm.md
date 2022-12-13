@@ -3,7 +3,7 @@ rm 命令用于删除文件。
 ## 命令格式
 
 ```bash
-peg rm [bucket-uri] [option]
+peg rm <bucket-uri> [option]
 ```
 
 > 关于此命令的其他通用选项（例如切换存储桶、切换用户账号等），请参见 [通用选项](https://github.com/LemonPrefect/Peg.ts/wiki/%E9%80%9A%E7%94%A8%E9%80%89%E9%A1%B9) 文档。

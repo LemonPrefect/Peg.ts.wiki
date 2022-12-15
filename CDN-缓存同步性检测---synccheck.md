@@ -22,13 +22,13 @@ rm 命令包含以下可选 option：
 
 ## 操作示例
 
-** 查询 bucket1/fig1.png 是否同步缓存 **
+**查询 bucket1/fig1.png 是否同步缓存**
 
 ```bash
 peg synccheck doge://bucket1/fig1.png
 ```
 
-**查询 pictrue 文件夹下的所有文件是否同步缓存 **
+**查询 pictrue 文件夹下的所有文件是否同步缓存**
 
 ```bash
 peg synccheck doge://bucket1/pictrue/ -r
@@ -40,7 +40,7 @@ peg synccheck doge://bucket1/pictrue/ -r
 peg synccheck doge://bucket1/pictrue/ doge://bucket1/docs/ -r
 ```
 
-**删除 pictrue 文件夹和 docs 文件夹下的所有 png 文件是否同步缓存，且只输出 URL **
+**删除 pictrue 文件夹和 docs 文件夹下的所有 png 文件是否同步缓存，且只输出 URL**
 
 ```bash
 peg synccheck doge://bucket1/pictrue/ doge://bucket1/docs/ -r --url
